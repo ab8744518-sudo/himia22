@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "Этнохимиялық анықтамалық — Зертхана №2: Сабындану реакциялары",
+  description:
+    "Интерактивті виртуалды зертхана: табиғи майлардан сабын алу. Сабындану реакциялары, триглицеридтердің гидролизі.",
 };
 
 export default function RootLayout({
