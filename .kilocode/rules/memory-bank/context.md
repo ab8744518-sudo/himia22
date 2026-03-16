@@ -14,6 +14,13 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] Ethno-Chemistry virtual lab: Зертхана №2 — Табиғи майлардан сабын алу (saponification)
+  - BeakerAnimation.tsx — SVG animated beaker with bubbles, flame, salt crystals
+  - ChemicalEquation.tsx — triglyceride hydrolysis equations and soap amphiphile structure
+  - MaterialsPanel.tsx — oil (sunflower/olive) and alkali (NaOH/KOH) selectors with safety notes
+  - StepPanel.tsx — 4-step lab procedure with navigation
+  - ResearchQuiz.tsx — 3 research questions with hints, answers, keyword scoring
+  - SaponificationLab.tsx — main orchestrator with 3 tabs (Зерттеу / Теңдеу / Сұрақтар)
 
 ## Current Structure
 
@@ -85,3 +92,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-16 | Built full Ethno-Chemistry virtual lab (Зертхана №2 — Сабындану) |
